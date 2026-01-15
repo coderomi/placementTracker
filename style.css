@@ -1,0 +1,341 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ================= NAVBAR ================= */
+#navigation {
+    margin-bottom: 40px;
+}
+
+/* existing navbar ul */
+#navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    padding: 15px 25px;
+    background: linear-gradient(90deg, #4e54c8, #8f94fb);
+    border-radius: 12px;
+    flex-wrap: wrap;
+}
+
+/* ================= SEARCH (ADDED) ================= */
+#navigation ul {
+    justify-content: space-between;
+}
+
+/* left menu wrapper */
+.nav-left {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+/* search container */
+.nav-search {
+    display: flex;
+    align-items: center;
+}
+
+/* search input */
+#searchInput {
+    width: 220px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#searchInput::placeholder {
+    color: #666;
+}
+
+#searchInput:focus {
+    box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+/* ================= NAV LINKS ================= */
+#navigation a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#navigation a:hover {
+    background-color: rgba(255,255,255,0.25);
+    transform: scale(1.05);
+}
+
+/* ================= HERO ================= */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 30px;
+    background: linear-gradient(to right, #4e54c8, #8f94fb);
+    border-radius: 20px;
+    margin-bottom: 50px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+#hero h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+    animation: slideIn 1s ease forwards;
+}
+
+#hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    animation: fadeIn 1.8s ease forwards;
+}
+
+#hero .btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #43a047;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.3s, background 0.3s;
+}
+
+#hero .btn:hover {
+    transform: scale(1.07);
+    background-color: #2e7d32;
+}
+
+.hero-image img {
+    max-width: 420px;
+    border-radius: 18px;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* ================= SECTION HEADINGS ================= */
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* ================= CARD LAYOUT ================= */
+#companyCards,
+#collegeCards,
+#jobrolesCards,
+#studentCards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+/* ================= COMPANY CARD ================= */
+#companyCards .card {
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    width: 300px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#companyCards .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.22);
+}
+
+/* ================= COLLEGE CARD ================= */
+#collegeCards .card {
+    background: #e0f7fa;
+    border-left: 6px solid #00acc1;
+    border-radius: 16px;
+    padding: 24px;
+    width: 330px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#collegeCards .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0,0,0,0.25);
+}
+
+/* ================= JOB ROLE CARD ================= */
+#jobrolesCards .card {
+    background: #e8f5e9;
+    border-left: 6px solid #43a047;
+    border-radius: 16px;
+    padding: 22px;
+    width: 300px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#jobrolesCards .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0,0,0,0.25);
+}
+
+/* ================= STUDENT CARD ================= */
+.student-card {
+    background: #ced3e1;
+    border-left: 6px solid #5779eb;
+    border-radius: 16px;
+    padding: 22px;
+    width: 320px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.student-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0,0,0,0.25);
+}
+/* ================= STUDENT IMAGE ================= */
+
+.student-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.student-image img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #5779eb;
+    background-color: #fff;
+}
+
+
+/* ================= ANIMATIONS ================= */
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-40px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ================= RESPONSIVE SEARCH ================= */
+@media (max-width: 768px) {
+    #navigation ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    #searchInput {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+/* ================= MOBILE VIEW FIX ================= */
+
+/* Tablets & mobiles */
+@media (max-width: 768px) {
+
+    /* Navbar layout */
+    #navigation ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* Left menu center */
+    .nav-left {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Search box center */
+    .nav-search {
+        justify-content: center;
+        width: 100%;
+    }
+
+    #searchInput {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* Hero section */
+    #hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        margin-top: 25px;
+        max-width: 300px;
+    }
+}
+
+/* Small mobiles */
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    #hero {
+        padding: 30px 18px;
+    }
+
+    #hero h1 {
+        font-size: 28px;
+    }
+
+    #hero p {
+        font-size: 14px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    /* Cards full width */
+    #companyCards .card,
+    #collegeCards .card,
+    #jobrolesCards .card,
+    .student-card {
+        width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 240px;
+    }
+}
+
